@@ -71,3 +71,18 @@ Author_guide_SPbPU-student-thesis.tex
 *.tuc
 *.doc
 *.docx
+
+# Java build
+target/
+*.class
+*.jar
+*.iml
+.idea/
+sartp-project/results/
+
+# LaTeX
+*.fdb_latexmk
+*.pdf
+*.nav
+*.snm
+*.vrb
